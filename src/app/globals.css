@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #0a0c10;
+  --bg-velvet: #12161f;
+  --bg-elevated: #171c27;
+  --gold-primary: #c8a45d;
+  --gold-light: #e4ca90;
+  --text-ivory: #f5f2eb;
+  --text-muted: #9ca3af;
+  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-obsidian);
+  color: var(--text-ivory);
+}
+
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--text-ivory);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+}
+
+.font-serif-display {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f3dfb3 0%, #c8a45d 52%, #9e7a34 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.luxury-card {
+  background: linear-gradient(180deg, rgba(23, 28, 39, 0.92) 0%, rgba(15, 18, 26, 0.98) 100%);
+  border: 1px solid rgba(200, 164, 93, 0.16);
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.luxury-card:hover {
+  border-color: rgba(200, 164, 93, 0.45);
+  box-shadow: 0 18px 40px -18px rgba(200, 164, 93, 0.2);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0c10;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #272d3d;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c8a45d;
+}
